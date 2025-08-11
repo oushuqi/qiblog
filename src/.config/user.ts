@@ -7,14 +7,14 @@ export const userConfig: Partial<UserConfig> = {
     author: 'QI',
     description: '完美的日子，永远在迷思。',
     website: 'https://astro-theme-typography.vercel.app/',
-    pageSize: 5,
+    pageSize: 7,
     socialLinks: [
       {
         name: 'douban',
         href: 'https://github.com/moeyua/astro-theme-typography',
       },
       {
-        name: 'rss',
+        name: 'photos',
         href: '/atom.xml',
       },
       {
@@ -46,7 +46,8 @@ export const userConfig: Partial<UserConfig> = {
     ],
     categoryMap: [{ name: '胡适', path: 'hu-shi' }],
     footer: [
-      '2023-2025 @Qi',
+      '2023-2025 @Qi
+     ———行星的轨道',
     ],
   },
   appearance: {
