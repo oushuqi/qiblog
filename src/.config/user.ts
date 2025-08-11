@@ -46,8 +46,7 @@ export const userConfig: Partial<UserConfig> = {
     ],
     categoryMap: [{ name: '胡适', path: 'hu-shi' }],
     footer: [
-      '2023-2025 @Qi
-     ———行星的轨道',
+      '2023-2025 @Qi/宇宙永恒的贫苦',
     ],
   },
   appearance: {
@@ -55,6 +54,8 @@ export const userConfig: Partial<UserConfig> = {
     locale: 'zh-cn',
     colorsLight: {
       primary: '#444693',
+      secondary: '#ff9324',
+      hightlight: '#03569a',
       background: '#c3f0d3',
     },
     colorsDark: {
