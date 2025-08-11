@@ -45,10 +45,25 @@ export const userConfig: Partial<UserConfig> = {
       },
     ],
     categoryMap: [{ name: '胡适', path: 'hu-shi' }],
-    footer: [
-      '2023-2025 @Qi/宇宙永恒的贫苦',
-    ],
-  },
+    footer: {
+  // 社交链接
+  links: [
+    {
+      name: 'douban',
+      url: '/atom.xml', // 或 /rss.xml
+    },
+    {
+      name: 'Email',
+      url: 'email@radishzz.cc',
+    }
+    // {
+    //   name: 'qi',
+    //   url: 'https://x.com/radishzz_',
+    // },
+  ]
+  // 建站年份
+  startYear: 2025
+}
   appearance: {
     theme: 'system',
     locale: 'zh-cn',
