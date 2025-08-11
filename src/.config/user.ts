@@ -2,15 +2,15 @@ import type { UserConfig } from '~/types'
 
 export const userConfig: Partial<UserConfig> = {
  site: {
-    title: '动物世界',
-    subtitle: 'Typography',
-    author: 'Moeyua',
-    description: 'Rediscory the beauty of typography',
+    title: 'OUSHUQI',
+    subtitle: '直到世界尽头',
+    author: 'QI',
+    description: '完美的日子，永远在迷思。',
     website: 'https://astro-theme-typography.vercel.app/',
     pageSize: 5,
     socialLinks: [
       {
-        name: 'github',
+        name: 'douban',
         href: 'https://github.com/moeyua/astro-theme-typography',
       },
       {
@@ -19,10 +19,6 @@ export const userConfig: Partial<UserConfig> = {
       },
       {
         name: 'twitter',
-        href: 'https://github.com/moeyua/astro-theme-typography',
-      },
-      {
-        name: 'mastodon',
         href: 'https://github.com/moeyua/astro-theme-typography',
       },
     ],
@@ -40,6 +36,10 @@ export const userConfig: Partial<UserConfig> = {
         href: '/categories',
       },
       {
+        name: 'Photos',
+        href: '/photos',
+      },
+       {
         name: 'About',
         href: '/about',
       },
