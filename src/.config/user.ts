@@ -46,14 +46,14 @@ export const userConfig: Partial<UserConfig> = {
     ],
     categoryMap: [{ name: '胡适', path: 'hu-shi' }],
     footer: [
-      '2024 year <a target="_blank" href="%website">%author</a>',
+      '2023-2025 @Qi',
     ],
   },
   appearance: {
     theme: 'system',
     locale: 'zh-cn',
     colorsLight: {
-      primary: '#2e405b',
+      primary: '#444693',
       background: '#c3f0d3',
     },
     colorsDark: {
