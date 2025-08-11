@@ -46,24 +46,9 @@ export const userConfig: Partial<UserConfig> = {
     ],
     categoryMap: [{ name: '胡适', path: 'hu-shi' }],
     footer: [
-  // 社交链接
-  links: [
-    [
-      name: 'douban',
-      url: '/atom.xml', // 或 /rss.xml
+      '2023-2025 @Qi',
     ],
-    {
-      name: 'Email',
-      url: 'email@radishzz.cc',
-    }
-    // [
-    //   name: 'qi',
-    //   url: 'https://x.com/radishzz_',
-    // ],
-  ]
-  // 建站年份
-  startYear: 2025
-]
+  },
   appearance: {
     theme: 'system',
     locale: 'zh-cn',
