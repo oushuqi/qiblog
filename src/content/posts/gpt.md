@@ -1,3 +1,13 @@
+---
+title: GPT
+pubDate: 2025-03-16
+categories: ['Articles']
+description: ''
+slug: tolerance-and-freedom
+---
+
+
+
 # gpt
 
 
